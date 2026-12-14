@@ -273,7 +273,7 @@ button {
 }
 
 .read_more:hover {
-     color: #28a745;
+     color: #ffc107;
      transition: ease-in all 0.5s;
 }
 
@@ -498,7 +498,26 @@ ul.email li i {
 .banner_img figure {
      margin: 0;
 }
+.logo a {
+display: inline-block;
+white-space: nowrap;
+text-decoration: none;
+}
 
+.logo a img {
+display: inline-block;
+vertical-align: middle;
+}
+
+.logo a span {
+display: inline-block;
+vertical-align: middle;
+margin-left: 8px;
+line-height: 1.15;
+font-size: 16px;
+font-weight: bold;
+color: #2d2c2c; /* Change to #ffffff if your header background is dark */
+}
 
 /** end banner section **/
 
@@ -596,12 +615,12 @@ ul.email li i {
 
 .about .read_more {
      color: #fff;
-     background: #3e0bce;
+     background: #28a745;
 }
 
 .about .read_more:hover {
      color: #28a745;
-     background: #3e0bce;
+     background: #28a745;
 }
 
 
@@ -638,46 +657,79 @@ ul.email li i {
 
 /** end coaches **/
 
-
-/** shop section **/
-
-.shop {
+/** start schedule **/
+.schedule {
      background: #fff;
+     padding: 90px 30px 90px 30px;
+}
+table.camp_schedule {
+width: 90%;
+margin: 30px auto;
+border-collapse: collapse;
+background-color: #ffffff;
+font-size: 17px;
+line-height: 30px;
+color: #282828;
 }
 
-.shop .titlepage {
+table.camp_schedule th,
+table.camp_schedule td {
+border: 1px solid #d9d9d9;
+padding: 15px 20px;
+text-align: left;
+vertical-align: top;
+}
+
+table.camp_schedule th {
+background-color: #28a745;
+color: #2d2c2c;
+font-weight: bold;
+}
+
+table.camp_schedule tbody tr:hover {
+background-color: #fffdf5;
+}
+/** end schedule **/
+
+/** bring section **/
+
+.bring {
+	background: url(../images/about_bg.jpg);
+}
+
+.bring .titlepage {
      padding-bottom: 0;
      max-width: 458px;
      float: left;
 }
 
-.shop .titlepage h2 {
+.bring .titlepage h2 {
      padding-bottom: 30px;
      color: #2d2c2c;
 }
 
-.shop .titlepage p {
+.bring .titlepage p {
      font-weight: 400;
      font-size: 17px;
      line-height: 30px;
-     color: #282828;
+     color: #fff;
      padding-bottom: 29px;
 }
 
-.shop_img {
+.bring_img {
      padding-left: 40px;
 }
 
-.shop_img figure {
+.bring_img figure {
      margin: 0;
 }
 
-.shop .titlepage .read_more::before {
+.bring .titlepage .read_more::before {
      left: 89px;
 }
 
 
-/** end shop section **/
+/** end bring section **/
 
 
 /** testimonial **/
@@ -692,38 +744,7 @@ ul.email li i {
      color: #fff;
 }
 
-.carousel-indicators {
-     display: none;
-}
 
-#myCarousel a.carousel-control-next,
-#myCarousel a.carousel-control-prev {
-     background: #28a745;
-     width: 72px;
-     height: 72px;
-     top: 112%;
-     opacity: 1;
-     font-size: 33px;
-     border-radius: 40px;
-     color: #fff;
-}
-
-#myCarousel a.carousel-control-prev {
-     left: 44%;
-}
-
-#myCarousel a.carousel-control-next {
-     right: 44%;
-}
-
-#myCarousel a.carousel-control-next:focus,
-#myCarousel a.carousel-control-next:hover,
-#myCarousel a.carousel-control-prev:focus,
-#myCarousel a.carousel-control-prev:hover {
-     color: #fff;
-     background: #ffc107;
-     opacity: 1;
-}
 
 .relative {
      position: inherit;
@@ -736,7 +757,7 @@ ul.email li i {
 }
 
 .test_box {
-     background: #f0390f;
+     background: #ffc107;
      border-radius: 20px;
      padding: 0 20px 40px 20px;
 }
@@ -1052,23 +1073,23 @@ ul.social_icon li a:hover {
      font-weight: normal;
      border-radius: 11px;
      border: inherit;
-     box-shadow: 0px 0px 2px 0 #f34b52d4;
+     box-shadow: 0px 0px 2px 0 #ffc107;
 }
 
 .custom-select {
      padding: 0px 10px;
-     color: #28a745;
+     color: #ffc107;
      font-size: 17px;
      height: 50px;
      border: inherit;
-     box-shadow: 0px 0px 2px 0 #f34b52d4;
+     box-shadow: 0px 0px 2px 0 #ffc107;
      margin-bottom: 20px;
      border-radius: 11px;
 }
 
 .custom-select:focus {
      border: inherit;
-     box-shadow: 0px 0px 2px 0 #f34b52d4;
+     box-shadow: 0px 0px 2px 0 #ffc107;
 }
 
 .main_form .textarea {
@@ -1082,7 +1103,7 @@ ul.social_icon li a:hover {
      height: 155px;
      border-radius: 11px;
      border: inherit;
-     box-shadow: 0px 0px 2px 0#f34b52d4;
+     box-shadow: 0px 0px 2px 0#ffc107;
 }
 
 .main_form .send_btn {
